@@ -1,0 +1,4 @@
+interface:
+  display_name: "fleetctl"
+  short_description: "Run commands, move files and submit Slurm jobs on your own machines"
+  default_prompt: "Use $fleetctl: run fleetctl doctor and fleetctl list, then do the work through the narrowest fleetctl verb that fits."
